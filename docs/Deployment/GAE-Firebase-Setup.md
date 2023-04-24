@@ -50,8 +50,6 @@ The [`SECRET_KEY`](https://flask.palletsprojects.com/en/1.1.x/config/#SECRET_KEY
 
 # Firebase Setup
 
-You will need to create both a Firebase Project, and a Firebase Web App to enable logging in to your local instance of The Blue Alliance web app.
-
 1. Navigate to the [Firebase Console](https://console.firebase.google.com/)
 2. Click `Add Project`
 3. Enter a project name to work with - preferably something namespace'd to yourself (ex: `tba-dev-zach`)
@@ -63,7 +61,7 @@ You will need to create both a Firebase Project, and a Firebase Web App to enabl
 
 ### Setup Firebase Keys
 
-After setting up your Firebase Web App, you will be shown a set of keys. It's only necessary to setup the configuration keys locally. Keys are referenced from a `tba_keys.js` file. This file is not checked in to source control, but a template of the file is. You can copy the template and add your own keys to the file.
+After setting up your app, you should see a set of keys. It's only necessary to setup the configuration keys locally. Keys are referenced from a `tba_keys.js` file. This file is not checked in to source control, but a template of the file is. You can copy the template and add your own keys to the file.
 
 ```
 $ cp src/backend/web/static/javascript/tba_js/tba_keys_template.js src/backend/web/static/javascript/tba_js/tba_keys.js
